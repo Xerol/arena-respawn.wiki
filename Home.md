@@ -1,1 +1,1 @@
-Welcome to the arena-respawn wiki!
+[[Table of Contents]]
