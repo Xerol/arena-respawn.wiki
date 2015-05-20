@@ -1,20 +1,16 @@
 <p align="center"><img src="https://raw.githubusercontent.com/awkisopen/arena-respawn/master/media/arena_respawn_brand_512.png" alt="Arena: Respawn" width="350px" /><br /><h2 align="center"><a href="http://steamcommunity.com/groups/ArenaRespawn">Steam Group</a> &bull; <a href="http://wiki.respawn.tf">Wiki</a> &bull; <a href ="https://github.com/Xerol/arena-respawn/raw/master/addons/sourcemod/plugins/arena_respawn.smx">Plugin Download</a></h2></p>
 
 ## General Information
-[[About|About Arena:Respawn]]
-[[Plugin|About the A:R Plugin]]
-[[History|Version History / Changes]]
+* [[About|About Arena:Respawn]]
+* [[Plugin|About the A:R Plugin]]
+* [[History|Version History / Changes]]
 
 ## For Server Administrators
-[[Setup|Installing the A:R Plugin]]
-[[Configuration|ConVars and Their Uses]]
+* [[Setup|Installing the A:R Plugin]]
+* [[Configuration|ConVars and Their Uses]]
 
 ## For Developers
 To-Do: Fill out this list.
-
-**Arena: Respawn** is a custom gamemode for [Team Fortress 2](http://www.teamfortress.com). Like Arena mode, the primary objective is to kill the other team before they kill yours. Unlike Arena mode, players can be respawned mid-round if a teammate captures the central control point.
-
-This simple rule change has proven to be an interesting addition to the Arena gamemode, as mentioned in the [Official Team Fortress 2 blog](http://www.teamfortress.com/post.php?id=14487). If you'd like to try it out before installing, hop into a [server near you](http://steam.respawn.tf) and give it a spin.
 
 ## Before you download
 
