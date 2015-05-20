@@ -68,4 +68,4 @@ The A:R Plugin contains rudimentary support for play on Domination-style maps. T
 
 ## Next Steps
 
-Now that you're up and running, it's time to [[add some maps|Maps]] and [[configure A:R to your every whim|Configuration]].
+Now that you're up and running, it's time to [[add some maps|Maps]] and [[configure A:R to your every whim|Configuration]]. And let us know that you're out there by joining and posting to the [A:R Server Admins Mailing List](https://groups.google.com/d/forum/arena-respawn-servers)!
