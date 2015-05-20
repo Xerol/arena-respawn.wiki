@@ -1,13 +1,13 @@
 <p align="center"><img src="https://raw.githubusercontent.com/awkisopen/arena-respawn/master/media/arena_respawn_brand_512.png" alt="Arena: Respawn" width="350px" /><br /><h2 align="center"><a href="http://steamcommunity.com/groups/ArenaRespawn">Steam Group</a> &bull; <a href="http://wiki.respawn.tf">Wiki</a> &bull; <a href ="https://github.com/Xerol/arena-respawn/raw/master/addons/sourcemod/plugins/arena_respawn.smx">Plugin Download</a></h2></p>
 
 ## General Information
-* [[About|About Arena:Respawn]]
-* [[Plugin|About the A:R Plugin]]
-* [[History|Version History / Changes]]
+* [[About Arena:Respawn|About]]
+* [[About the A:R Plugin|Plugin]]
+* [[Version History / Changes|History]]
 
 ## For Server Administrators
-* [[Setup|Installing the A:R Plugin]]
-* [[Configuration|ConVars and Their Uses]]
+* [[Installing the A:R Plugin|Setup]]
+* [[ConVars and Their Uses|Configuration]]
 
 ## For Developers
 To-Do: Fill out this list.
