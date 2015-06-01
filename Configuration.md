@@ -14,6 +14,8 @@ Turns **Arena: Respawn** on or off. It's recommended to unload the plugin manual
 
 These ConVars change how A:R plays in various ways. The default values are automatically implemented without any need to add them to a configuration file.
 
+You can enable different behaviors for public and tournament modes by setting these to different values in `respawn.public.cfg` and `respawn.tournament.cfg` in the `cfg/sourcemod/` folder.
+
 ### `ars_cap_time`
 **Default value:** `1.0`  
 **Recommended tournament value:** `1.25`
