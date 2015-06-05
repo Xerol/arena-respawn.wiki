@@ -60,3 +60,20 @@ These only have an effect when in [[Tournament Mode]].
 **Default value:** `0`
 
 This feature is experimental. Set to `1` to enable. Bans now display as "HIDDEN" when made, and neither team can ready until both teams have set a ban. Duplicate bans are allowed, leaving 8 out of the 9 classes available for play in that match.
+
+### `ars_tournament_medicbans`
+**Default value:** `1`
+
+This feature is experimental. Set to `0` to disallow medic from being banned by teams.
+
+### `ars_tournament_banlocks`
+**Default value:** `0`
+
+This feature is experimental. Set to `1` to automatically lock in a team's ban once entered. Admins can clear a team's ban with the `ars_bluban_clear` and `ars_redban_clear` commands, and set a team's ban with `ars_bluban_set [class]` and `ars_redban_set [class]`. (For additional utility, you can use either `blu` or `blue` in those commands.)
+
+### `ars_tournament_adminstart`
+**Default value:** `0`
+
+This feature is experimental. Set to `1` if an admin is required to start the tournament round. The plugin will simply wait once both teams are ready, remaining in pre-tournament mode until an admin executes the `ars_tournament_begin` command.
+
+The `ars_tournament_begin` command will fail if any player on either team is playing a banned or duplicate class. At this time there is no way (through this plugin) to force players to change class, although other plugins may provide that functionality. A planned future feature is to optionally enable forcing such players onto non-prohibited classes automatically.
