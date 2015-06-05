@@ -76,4 +76,7 @@ This feature is experimental. Set to `1` to automatically lock in a team's ban o
 
 This feature is experimental. Set to `1` if an admin is required to start the tournament round. The plugin will simply wait once both teams are ready, remaining in pre-tournament mode until an admin executes the `ars_tournament_begin` command.
 
-The `ars_tournament_begin` command will fail if any player on either team is playing a banned or duplicate class. At this time there is no way (through this plugin) to force players to change class, although other plugins may provide that functionality. A planned future feature is to optionally enable forcing such players onto non-prohibited classes automatically.
+The `ars_tournament_begin` command will fail if either team has not set a ban. Admins can use the ban set commands (detailed in the section on ban locks) to force a ban on teams that have not chosen a class to ban.
+
+The command will also fail if any player on either team is playing a banned or duplicate class. At this time there is no way (through this plugin) to force players to change class, although other plugins may provide that functionality. A planned future feature is to optionally enable forcing such players onto non-prohibited classes automatically.
+
